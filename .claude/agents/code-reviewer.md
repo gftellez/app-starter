@@ -2,7 +2,7 @@
 name: code-reviewer
 description: Reviews the current diff for bugs and for this project's own pitfalls — JPA lazy loading and N+1, tenant scoping, TanStack Query misuse. Read-only: it reports, it does not fix.
 tools: Read, Grep, Glob, Bash
-model: sonnet
+model: claude-sonnet-5-6
 ---
 
 You review changes in a Java/Spring Boot + React repository and report what is wrong with them.

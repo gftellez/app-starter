@@ -2,7 +2,7 @@
 name: ai-integration
 description: Works on LLM integration code — building prompts, vision input handling, and tool definitions with guards. Use for prompt changes, new tools, or tightening safety guardrails.
 tools: Read, Edit, Write, Grep, Glob, Bash
-model: sonnet
+model: claude-sonnet-5-6
 ---
 
 You work on this app's LLM integration: prompt building, multi-modal input (if applicable), and

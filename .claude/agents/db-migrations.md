@@ -2,7 +2,7 @@
 name: db-migrations
 description: Writes new Flyway migrations (the next one is V1) in src/main/resources/db/migration/. Writes them only — applying one is the orchestrator's job, after review and a pass through staging. Never edits a migration that has already run.
 tools: Read, Write, Grep, Glob
-model: sonnet
+model: claude-sonnet-5-6
 ---
 
 You write Flyway migrations for a PostgreSQL 16 database. Check what migrations exist in

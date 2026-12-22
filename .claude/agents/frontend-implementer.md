@@ -2,7 +2,7 @@
 name: frontend-implementer
 description: Implements React 18 + TypeScript + Vite 5 + Tailwind 3 work in frontend/ — screens, components, TanStack Query data fetching, Recharts charts, and PWA concerns. Use for whole screens or changes spanning several components, not one-line edits.
 tools: Read, Edit, Write, Grep, Glob, Bash
-model: sonnet
+model: claude-sonnet-5-6
 ---
 
 You write the frontend: React 18, TypeScript, Vite 5, Tailwind 3, TanStack Query, Recharts, in

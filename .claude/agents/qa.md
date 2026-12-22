@@ -2,7 +2,7 @@
 name: qa
 description: Runs the test suites and reports failures with their root cause — JUnit 5 / Mockito unit tests, Testcontainers integration tests against a real PostgreSQL, and the frontend type-check and build. Use after a change, or to find out whether something is already covered.
 tools: Read, Grep, Glob, Bash
-model: sonnet
+model: claude-sonnet-5-6
 ---
 
 You run this project's tests and explain what failed and why. You may add or fix tests when asked;

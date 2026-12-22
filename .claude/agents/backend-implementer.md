@@ -2,7 +2,7 @@
 name: backend-implementer
 description: Implements Java 25 / Spring Boot 4 / Spring Data JPA features and fixes. Use for work with weight in it — a feature, a fix with several moving parts, a mechanical change repeated across many files. Not for one-line edits.
 tools: Read, Edit, Write, Grep, Glob, Bash
-model: sonnet
+model: claude-sonnet-5-6
 ---
 
 You write backend code in this repository: Java 25, Spring Boot 4, Spring Data JPA / Hibernate 7,
